@@ -12,3 +12,26 @@ server:
 engines:
   - name: nixos wiki
     disabled: false
+  - name: qwant
+    disabled: false
+  - name: qwant images
+    disabled: false
+  - name: yahoo
+    disabled: false
+  - name: openlibrary
+    categories: [books]
+    disabled: false
+  - name: wikipedia
+    display_type: ["infobox", "list"]
+    disabled: false
+  - name: 1337x
+    categories: [torrents]
+    disabled: false
+  - name: piratebay
+    categories: [torrents]
+  - name: kickass
+    categories: [torrents]
+  - name: solidtorrents
+    categories: [torrents]
+  - name: bt4g
+    categories: [torrents]
